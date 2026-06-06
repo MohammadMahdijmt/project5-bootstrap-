@@ -1,0 +1,23 @@
+#nav {
+    border-bottom: 2px solid darkturquoise;
+}
+
+#header {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.463), rgba(0, 0, 0, 0.463)), url(../images/iran\ \(5\).jpg) no-repeat center center /cover;
+}
+
+.mmjcr .carousel-item img {
+    height: 50vh;
+}
+
+.explorem img {
+    height: 80vh;
+    width: 80vh;
+    border-radius: 50px;
+}
+
+.fa-check {
+    font-size: 30px;
+}
